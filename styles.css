@@ -1,0 +1,96 @@
+/* Estilo general del cuerpo */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #1a1a1a; /* negro suave */
+  color: white;
+}
+
+/* Encabezado con distribución horizontal */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #990000; /* rojo oscuro */
+  padding: 20px;
+}
+
+/* Sección izquierda: imagen + texto */
+.pantalla-inicio {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Imagen del logo */
+.pantalla-inicio img {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+}
+
+/* Título de bienvenida */
+.pantalla-inicio h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* Botón de inicio de sesión */
+.botón button {
+  padding: 10px 20px;
+  background-color: #cc0000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Formulario de login oculto por defecto */
+.pantalla-login {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background-color: #2c2c2c;
+  border-top: 2px solid #cc0000;
+  justify-content: center;
+  align-items: center;
+  height: 100hv;
+}
+
+/* Campos de entrada */
+.pantalla-login input {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #444;
+  color: white;
+  width: 250px;
+  margin: 0 auto;
+}
+
+/* Botón de ingresar */
+.pantalla-login button {
+  padding: 10px;
+  background-color: #e60000;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 150px;
+  margin: 0 auto;
+}
+
+/* Enlace de registro */
+.pantalla-login a {
+  color: #ff6666;
+  text-align: center;
+  display: block;
+  margin-top: 10px;
+  text-decoration: underline;
+}
+
+.pantalla-login a:hover {
+  color: #ff9999;
+}
