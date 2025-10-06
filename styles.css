@@ -56,7 +56,7 @@ header {
   border-top: 2px solid #cc0000;
   justify-content: center;
   align-items: center;
-  height: 100hv;
+  height: 100vh;
 }
 
 /* Campos de entrada */
@@ -93,4 +93,28 @@ header {
 
 .pantalla-login a:hover {
   color: #ff9999;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.contenedor {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main, .pantalla-login {
+  flex: 1;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  text-align: center;
+  padding: 10px;
 }
